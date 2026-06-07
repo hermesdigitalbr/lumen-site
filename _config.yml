@@ -1,0 +1,8 @@
+title: Lumen
+description: Today's Gospel and a minute of prayer.
+theme: null
+plugins: []
+include:
+  - index.html
+  - privacy.html
+  - terms.html
